@@ -57,7 +57,7 @@ ___
 1. Seleção
 
 selecionar ```LMB```
-deselecionar ```shift + LMB```
+desselecionar ```shift + LMB```
 janelas de seleção
 
 1. Apagar
