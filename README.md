@@ -17,8 +17,11 @@ ___
 ### Aula 01
 
 1. Instalação do Programa
-
-   - [Criando uma conta educacional](https://www.autodesk.com/br/education/edu-software/overview#)
+   1. Autocad
+      - [Criando uma conta educacional](https://www.autodesk.com/br/education/edu-software/overview#)
+   1. Open Cad Studio (alternativa open source ao Autocad)
+      1. Endereço para [download](https://www.opencadstudio.com/)
+      2. [Web app](https://www.opencadstudio.com/app/)
 
 2. Interface
 
