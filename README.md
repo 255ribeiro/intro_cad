@@ -24,16 +24,16 @@ ___
 
 #### Open Cad Studio (alternativa open source ao Autocad)
 
-      1. Endereço para [download](https://www.opencadstudio.com/)
-      2. [Web app](https://www.opencadstudio.com/app/)
+   1. Endereço para [download](https://www.opencadstudio.com/)
+   2. [Web app](https://www.opencadstudio.com/app/)
 
-1. Interface
+### Interface
 
-### Use o Autocad em Inglês!!!
+#### Use o Autocad em Inglês!!!
 
 [Como mudar o idioma](https://www.youtube.com/watch?v=cc1aDPPy91E)
 
-### Principais elementos da Interface (viewport 3d e linha de comando)
+#### Principais elementos da Interface (viewport 3d e linha de comando)
 
 <iframe width="972" height="547" src="https://www.youtube.com/embed/fW10h4q3qiw" title="AutoCad interface linha de comando e viewport" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
